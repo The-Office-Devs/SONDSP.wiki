@@ -4,13 +4,25 @@
 
 ### Back-end (`SONDSP-api`)
 * **Controllers em Par Interface + Implementação:**
-  * A interface (`*Controller.java`) concentra o contrato REST e as anotações OpenAPI (`@Tag`, `@Operation`, `@ApiResponse`) e parâmetros (`@PathVariable`, `@RequestBody`, `@ModelAttribute`, `@RequestParam`).
+  * A interface (`*Controller.java`) concentra o contrato REST e as anotações OpenAPI (`@Tag`, `@Operation`, `@ApiResponse` / `@ApiResponses`) e parâmetros (`@PathVariable`, `@RequestBody`, `@ModelAttribute`, `@RequestParam`).
+  * Exemplo de documentação OpenAPI nos controllers:
+    ```java
+    @Operation(description = "Retorna o aluno com base no ID")
+    @ApiResponses(value = {
+        @ApiResponse(responseCode = "200", description = "Aluno retornado"),
+        @ApiResponse(responseCode = "404", description = "Aluno não encontrado")
+    })
+    ```
   * A implementação (`*ControllerImpl.java`) contém o roteamento Spring (`@RestController`, `@RequestMapping`) e o controle de acesso (`@PreAuthorize`).
 * **DTOs, Forms e Filters:** Implementados preferencialmente como Java `record`s imutáveis.
 * **Nomenclatura de Banco de Dados (Migrations Flyway):**
   * Arquivos: `V[n]__descricao_em_snake_case.sql` em `SONDSP-api/src/main/resources/db/migration/`.
   * Tabelas e colunas em `snake_case`; tabelas associativas no formato `entidade1_x_entidade2` (ex.: `aluno_x_turma`, `funcao_x_permissao`).
-  * Chaves estrangeiras no padrão `id_<entidade>` e constraints com prefixo `c_pk_`, `c_fk_`, `c_uq_`, `c_ck_`.
+  * Nomes de atributos não repetem o nome da própria tabela (ex.: em `aluno`, a PK é `id`; FKs para `aluno.id` usam `id_aluno`).
+  * Outros objetos indicam seu tipo no nome:
+    * Sequences: `tabela_atributo_seq` (ex.: `aluno_id_seq`);
+    * Constraints: `c_<tipo>_<tabela>` (ex.: `c_pk_aluno`, `c_fk_sondagem_turma`, `c_uq_funcao_nome`, `c_ck_anotacao_aluno_texto`);
+    * Triggers: `t_<nome>` (ex.: `t_log_aluno`).
   * Pare o servidor antes de criar ou editar uma migration local.
 
 ### Front-end (`SONDSP-frontend`)
