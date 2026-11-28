@@ -340,3 +340,4 @@ erDiagram
 ```
 
 > **Tabelas de Auditoria Auxiliares:** Além das entidades acima, existem `account_activation_attempt` e `password_recovery_attempt` (sem FKs rígidas), que registram `email_hash` (SHA-256), `request_ip`, `attempted_at`, `outcome` e `reason` para controle de rate-limiting.
+
