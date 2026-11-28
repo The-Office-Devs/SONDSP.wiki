@@ -6,6 +6,7 @@
 * **Documentação Interativa (Swagger/OpenAPI):**
   * UI: `http://<host>:<port>/swagger-ui/index.html`
   * OpenAPI JSON: `http://<host>:<port>/v3/api-docs`
+  * O contrato publicado pelo Swagger deve ser considerado a referência viva dos schemas em cada versão.
 * **CORS:** Configurado em `SecurityConfigurations` com base na variável `FRONTEND_URL` (suporta múltiplas origens separadas por vírgula; padrão `http://localhost:5173`), métodos `GET, POST, PUT, DELETE, PATCH, OPTIONS` e `allowCredentials = true`.
 * **Paginação Padrão (`PageResponse<T>`):** Endpoints paginados aceitam parâmetros Spring Data (`page`, `size`, `sort`) e retornam:
   ```json
