@@ -99,3 +99,4 @@ Isso impede vazamento de stacktraces internos ou detalhes sensíveis para o clie
 | **Erro na importação de alunos (`Cabeçalho não encontrado` ou erro por linha)** | Planilha fora do layout esperado (metadados `Turma`, `Ano Letivo`, `Turno/Duração` ausentes nas primeiras 30 linhas ou colunas obrigatórias faltando) | Garantir formato `.xlsx`/`.xls` com `Turma` no padrão `CODIGO - NOME`, datas no formato válido e matrículas/números de chamada únicos. |
 | **`404` ao atualizar página do front-end (ex.: `/app-turmas`) em produção** | Servidor estático não configurado para fallback de SPA | Configurar rewrite rule redirecionando todas as rotas para `/index.html`. |
 | **Login falha com `401` após cadastro de usuário** | Usuário ainda não completou o fluxo de ativação de conta (`status = false`, `senha = null`) | Concluir a ativação em `/ativar-conta` usando o código enviado por e-mail. |
+
