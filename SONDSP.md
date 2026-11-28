@@ -121,3 +121,4 @@ Regras operacionais da Sondagem:
 ### F. Exportação de Relatório Excel (`.xlsx`)
 * O endpoint `/api/schoolClass/report/school-class-surveys/{schoolClassId}` gera uma planilha formatada via Apache POI (`SchoolClassReportRepository`) com logo da SME-SP, legendas dinâmicas com cores pedagógicas (`SurveyReportLegend`) e abas por eixo.
 * Os 5 eixos de Resolução de Problemas de Matemática (`NUMEROS_PROBLEMAS`, `ALGEBRA`, `PROBABILIDADE_ESTATISTICA`, `GEOMETRIA`, `GRANDEZAS_MEDIDAS`) são consolidados automaticamente em uma única aba chamada **"Mapeamento dos Eixos"** (`SurveySheetGroup.MATH_MAPPING`).
+
