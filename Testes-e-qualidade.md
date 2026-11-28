@@ -34,7 +34,7 @@ npm run lint
 
 **Estado atual observado da qualidade no Front-end:**
 * `npx tsc --noEmit`: executa sem erros de compilação TypeScript.
-* `npm run lint`: executa ESLint 10 (`js.configs.recommended`, `tseslint.configs.recommended`, `react-hooks`, `react-refresh`). Em verificação atual sobre a branch `dev`, reporta **26 erros e 3 warnings** existentes (principalmente uso de `any` em tipos auxiliares, `react-hooks/set-state-in-effect` e `react-refresh/only-export-components` em componentes shadcn/ui e dialogs).
+* `npm run lint`: executa ESLint 10 (`js.configs.recommended`, `tseslint.configs.recommended`, `react-hooks`, `react-refresh`). Em verificação sobre a branch `dev`, reporta **26 erros e 3 warnings** existentes (principalmente uso de `any` em tipos auxiliares, `react-hooks/set-state-in-effect` e `react-refresh/only-export-components` em componentes shadcn/ui e dialogs).
 * Não há suíte de testes unitários ou E2E (ex.: Vitest / Playwright) configurada no `package.json` atualmente.
 
 ---
