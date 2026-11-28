@@ -82,3 +82,4 @@ As páginas de domínio adotam o padrão de **container único + apresentações
 
 ### 4. Central de Ajuda (`/ajuda`)
 * Definida em [`help-center.data.ts`](../SONDSP-frontend/src/help-center/help-center.data.ts), disponibiliza guias passo a passo com capturas de tela (`src/assets/help/`) segmentados por perfil (`admin` e `professor`).
+
