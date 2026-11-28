@@ -86,6 +86,14 @@ npm run dev
 
 * O Vite inicia o servidor de desenvolvimento com HMR em `http://localhost:5173`.
 
+Comandos disponíveis no front-end:
+```bash
+npm run dev       # servidor de desenvolvimento com HMR
+npm run build     # checagem de tipos (tsc -b) e build de produção
+npm run lint      # análise estática com ESLint
+npm run preview   # pré-visualização local do build de produção
+```
+
 ### 3. Executar o Back-end via Docker *(alternativa)*
 
 ```bash
